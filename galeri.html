@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeri | Iron Horse Motor Club</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+        <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="logo.png"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="tentang-kami.html">Tentang Kami</a></li>
+            <li class="nav-item"><a class="nav-link" href="visi-misi.html">Visi & Misi</a></li>
+            <li class="nav-item"><a class="nav-link" href="produk-jasa.html">Produk & Jasa</a></li>
+            <li class="nav-item"><a class="nav-link active" href="galeri.html">Galeri</a></li>
+            <li class="nav-item"><a class="nav-link" href="klien.html">Klien</a></li>
+            <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-page d-flex align-items-center text-center">
+        <div class="container">
+            <h1 class="hero-title">Galeri</h1>
+            <p class="lead">Momen Terbaik Iron Horse Motor Club</p>
+        </div>
+    </header>
+
+    <!-- Gallery Filter -->
+    <section class="section-light py-3">
+        <div class="container">
+            <div class="text-center">
+                <button class="btn btn-outline-danger active me-2 mb-2" data-filter="all">Semua</button>
+                <button class="btn btn-outline-danger me-2 mb-2" data-filter="touring">Touring</button>
+                <button class="btn btn-outline-danger me-2 mb-2" data-filter="event">Event</button>
+                <button class="btn btn-outline-danger me-2 mb-2" data-filter="sosial">Bakti Sosial</button>
+                <button class="btn btn-outline-danger me-2 mb-2" data-filter="workshop">Workshop</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="section-light py-5">
+        <div class="container">
+            <div class="row g-4" id="gallery-grid">
+                <!-- Touring Images -->
+                <div class="col-md-4 gallery-item" data-category="touring">
+                    <div class="gallery-card">
+                        <img src="https://asset.kompas.com/crops/QNKIOep9uy3hrbYdP8QGt-2BXYw=/0x0:750x500/1200x800/data/photo/2023/11/28/6565aa1e32ab2.jpeg" class="gallery-img" alt="Touring Gunung">
+                        <div class="gallery-overlay">
+                            <h5>Touring Gunung Bromo</h5>
+                            <p>Desember 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="touring">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/1119796/pexels-photo-1119796.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Touring Pantai">
+                        <div class="gallery-overlay">
+                            <h5>Touring Pantai Selatan</h5>
+                            <p>November 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="touring">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/2116475/pexels-photo-2116475.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Touring Kota">
+                        <div class="gallery-overlay">
+                            <h5>City Ride Jakarta</h5>
+                            <p>Oktober 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Images -->
+                <div class="col-md-4 gallery-item" data-category="event">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/1853627/pexels-photo-1853627.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Anniversary Event">
+                        <div class="gallery-overlay">
+                            <h5>Anniversary ke-10</h5>
+                            <p>September 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="event">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/2116475/pexels-photo-2116475.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Gathering">
+                        <div class="gallery-overlay">
+                            <h5>Gathering Nasional</h5>
+                            <p>Agustus 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="event">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/1119796/pexels-photo-1119796.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Bike Show">
+                        <div class="gallery-overlay">
+                            <h5>Iron Horse Bike Show</h5>
+                            <p>Juli 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bakti Sosial Images -->
+                <div class="col-md-4 gallery-item" data-category="sosial">
+                    <div class="gallery-card">
+                        <img src="https://imgx.gridoto.com/crop/0x0:0x0/700x465/photo/2025/01/06/1f1f8442-9949-4720-b7cb-a702834d-20250106023710.jpg" class="gallery-img" alt="Bakti Sosial">
+                        <div class="gallery-overlay">
+                            <h5>Bakti Sosial Banjir</h5>
+                            <p>Januari 2025</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="sosial">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/6994982/pexels-photo-6994982.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Donasi">
+                        <div class="gallery-overlay">
+                            <h5>Donasi Panti Asuhan</h5>
+                            <p>Desember 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="sosial">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/6646917/pexels-photo-6646917.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Gotong Royong">
+                        <div class="gallery-overlay">
+                            <h5>Gotong Royong Desa</h5>
+                            <p>November 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Workshop Images -->
+                <div class="col-md-4 gallery-item" data-category="workshop">
+                    <div class="gallery-card">
+                        <img src="https://www.asosiasihondalombok.com/assets/images/630c5e04d9de8_ori.jpeg" class="gallery-img" alt="Safety Riding">
+                        <div class="gallery-overlay">
+                            <h5>Safety Riding Training</h5>
+                            <p>Oktober 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="workshop">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/3964704/pexels-photo-3964704.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Mechanic Workshop">
+                        <div class="gallery-overlay">
+                            <h5>Workshop Mekanik</h5>
+                            <p>September 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="workshop">
+                    <div class="gallery-card">
+                        <img src="https://images.pexels.com/photos/190574/pexels-photo-190574.jpeg?auto=compress&cs=tinysrgb&w=800" class="gallery-img" alt="Custom Workshop">
+                        <div class="gallery-overlay">
+                            <h5>Custom Bike Workshop</h5>
+                            <p>Agustus 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Gallery -->
+    <section class="section-dark py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Video Dokumentasi</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://images.pexels.com/photos/1119796/pexels-photo-1119796.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Video Thumbnail">
+                        </div>
+                        <div class="video-info">
+                            <h5>Touring Documentary 2024</h5>
+                            <p>Best moments dari touring tahun 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://images.pexels.com/photos/2116475/pexels-photo-2116475.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Video Thumbnail">
+                        </div>
+                        <div class="video-info">
+                            <h5>Safety Riding Tips</h5>
+                            <p>Tips berkendara aman dari instruktur</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://images.pexels.com/photos/1853627/pexels-photo-1853627.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Video Thumbnail">
+                        </div>
+                        <div class="video-info">
+                            <h5>Anniversary Highlights</h5>
+                            <p>Highlight acara anniversary ke-10</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Iron Horse Motor Club. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js"></script>
+    
+    <script>
+        // Gallery Filter
+        document.querySelectorAll('[data-filter]').forEach(button => {
+            button.addEventListener('click', function() {
+                // Update active button
+                document.querySelectorAll('[data-filter]').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Filter gallery items
+                const filter = this.getAttribute('data-filter');
+                document.querySelectorAll('.gallery-item').forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

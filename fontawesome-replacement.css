@@ -1,0 +1,33 @@
+/* FontAwesome CDN Replacement - Custom Icons */
+.fas, .fab {
+    font-family: 'Font Awesome 5 Free', 'Font Awesome 5 Brands', sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* Icon replacements with Unicode */
+.fa-eye:before { content: "👁"; }
+.fa-bullseye:before { content: "🎯"; }
+.fa-handshake:before { content: "🤝"; }
+.fa-shield-alt:before { content: "🛡"; }
+.fa-heart:before { content: "❤"; }
+.fa-wrench:before { content: "🔧"; }
+.fa-users:before { content: "👥"; }
+.fa-road:before { content: "🛣"; }
+.fa-leaf:before { content: "🍃"; }
+.fa-tshirt:before { content: "👕"; }
+.fa-calendar-alt:before { content: "📅"; }
+.fa-graduation-cap:before { content: "🎓"; }
+.fa-tools:before { content: "🔨"; }
+.fa-hotel:before { content: "🏨"; }
+.fa-star:before { content: "⭐"; }
+.fa-map-marker-alt:before { content: "📍"; }
+.fa-phone:before { content: "📞"; }
+.fa-envelope:before { content: "✉"; }
+.fa-paper-plane:before { content: "✈"; }
+.fa-play:before { content: "▶"; }
+.fab.fa-instagram:before { content: "📷"; }
+.fab.fa-facebook:before { content: "📘"; }
+.fab.fa-youtube:before { content: "📺"; }
+.fab.fa-tiktok:before { content: "🎵"; }
+.fab.fa-whatsapp:before { content: "💬"; }
